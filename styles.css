@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+/*Cuerpo y estilo general*/
+body {
+  margin: 0;
+  font-family: system-ui, monserra;
+  color: black;
+  background-color: white;
+}
+
+
+/*Espacio del contenido del main*/
+main {
+  padding: 1rem;
+}
+
+/*Estilos espaciales para partes de la barra de navegacion complementando el bootrstap*/
+a.nav-link{
+  color: beige;
+}
+a.nav-link.active{
+  color: beige;
+}
+h1.navbar-brand {
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/*estilos basicos del body predeterminados de stackblitz*/
+body {
+  background-color: #f8f9fa;
+  transition: all 0.3s ease;
+}
+
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05); 
+}
+
+.hero-vitalpet {
+  /*Imagen de fondo */
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),  url('https://images.pexels.com/photos/1938123/pexels-photo-1938123.jpeg'); /*Foto de Helena Lopes: https://www.pexels.com/es-es/fotofoto-de-enfoque-selectivo-de-tres-cachorros-atigrados-dentro-de-una-canasta-tejida-marron-1938123/ el uso de esta imagen es con fines academicos
+  
+  /* Ajuste de la imagen*/
+  background-size: cover;      /*cubre todo el espacio sin deformarse */
+  background-position: center; /*Centra la foto 
+
+  /*Tamaño*/
+  min-height: 600px;
+  width: 100%;
+  
+  /*Bordes*/
+  border-bottom: 5px solid #57BAF7; 
+}
+
+.user-avatar {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+#info-clave{
+  font-size: small;
+}
+
+#equipo{
+  color:#3d83ca
+}
+.img-miembro {
+  width: 140px; 
+  height: 140px; 
+  object-fit: cover;
+  border: 4px solid #0c002e; /*Estilo para los iconos del equipo inicial */
+  padding: 4px;
+  transition: all 0.3s ease;
+}
+
+/*Movimiento del texto*/
+.card-title, .card-text {
+  transition: transform 0.3s ease;
+  display: block;
+}
+/* Estilo para el contenedor de las cartas de usuario */
+.card-info {
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card-info:hover {
+  transform: translateY(-5px);
+}
+
+.btn-leer {
+  color: #57BAF7;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+#conoce-tu-mascota{
+  color: #3d83ca;
+}

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>VitalPet</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+   <header>
+    <!--Barra de navegacion tomada como referencia desde bootstrap https://getbootstrap.com/docs/5.0/components/navbar/-->
+   <nav class="navbar navbar-expand-lg" style="background-color: #57BAF7; text: " >
+   <div class="container-fluid">
+     <h1 class="navbar-brand"> Bienvenido</h1>
+     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+       <span class="navbar-toggler-icon"></span>
+     </button>
+     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+       <div class="navbar-nav">
+         <a class="nav-link" aria-current="page" href="#home">Home</a>
+         <a class="nav-link" href="#conoce-mascota">Conoce a tu mascota</a>
+         <a class="nav-link" href="#nuestro-equipo">Nuestro equipo</a>
+         <a class="nav-link" href="#quienes-somos">quienes somos</a>
+         <a class="nav-link" href="#Adopta">Adopta a un amigo</a>
+         <a class="nav-link" href="#Blog">Comentarios y blog</a>
+       </div>
+     </div>
+   </div>
+ </nav>
+   </header>
+   
+
+ <main class="container mt-5">
+   <!--Espacio de inicio o home ajustada de acuerdo al diseño responsivo de bootstrap, asi mismo se tomo en cuenta una de las propiedades de bootstrap para usar una imagen asi mismo se complemementa con los estilos del documento "styles para definir su tamaño y otros tipos de propiedades como degrade y la fuente de donde sale-->
+ <section id="home" class="hero-vitalpet d-flex align-items-center text-center">
+ <div class="container">
+     <div class="row justify-content-center">
+         <div class="col-md-10">
+             <h1 class="display-2 fw-bold text-white mb-3">
+                 Tu mascota merece lo mejor
+             </h1>
+             <p class="lead text-white mb-5">
+                 Cuidamos la salud y felicidad de tu mejor amigo con tecnología y amor.
+             </p>
+             <div class="d-flex justify-content-center gap-3">
+               <!--Se usa clase boton para el estilo pero se genera un redireccionamiento a otra seccion y al formulario que atrae leds o clientes-->
+                 <a href="#quienes-somos" class="btn btn-primary btn-lg px-4" id="btn-conocer">Conocer más</a>
+                 
+                 <a href="novedades.html" class="btn btn-outline-light btn-lg px-4">Notificarme con novedades</a>
+             </div>
+         </div>
+     </div>
+ </div>
+</section>
+ <!--La siguiente seccion permite tips e info de mascotas, sin embargo el texto y lo que se encuentra son ejemplos de como se dispondra de esta parte de la pagina de igual maneta se usan las propiedades de diseño responsive-->
+<section class="container mt-5" id="conoce-mascota">
+<div class="text-center mb-5">
+    <h2 id="conoce-tu-mascota" class="display-6">Conoce a tu Mascota</h2>
+    <p class="text-muted">
+        En este espacio compartimos tips y consejos generales para cuidar a cualquier animalito. 
+        Próximamente tendremos guías detalladas para cada tipo de mascota.
+    </p>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 card-info">
+            <h5 class="fw-bold">Tips de Alimentación</h5>
+            <p class="text-muted small">Datos sobre qué alimentos son seguros para mantener a los animales sanos y fuertes.</p>
+            <a href="#" class="btn-leer text-decoration-none">Ver más</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 card-info">
+            <h5 class="fw-bold">Higiene General</h5>
+            <p class="text-muted small">Información básica sobre el aseo y cuidado de la piel que toda mascota necesita.</p>
+            <a href="#" class="btn-leer text-decoration-none">Ver más</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm p-4 card-info">
+            <h5 class="fw-bold">Salud Mental</h5>
+            <p class="text-muted small">Ideas de juegos y actividades para que las mascotas no se estresen en casa.</p>
+            <a href="#" class="btn-leer text-decoration-none">Ver más</a>
+        </div>
+    </div>
+</div>
+
+<div class="mt-4 p-3 bg-light border-start border-primary border-4">
+    <p class="mb-0 small text-secondary">
+        Nota: Este espacio busca brindar información general. La personalización por raza o edad estará disponible pronto.
+    </p>
+</div>
+</section>
+ <!--En este caso se unifica seccion de dom y cssom al modificar los contenedores del equipo de traba, el ejemplo de proximamente se establece como el quipo de trabajo a futuro del proyecto-->
+<section class="container mt-5" id="nuestro-equipo">
+<h2 class="text-center mb-5 display-6" id="equipo" >Conozce a nuestro equipo</h2>
+        
+<div class="row g-4 justify-content-center">
+        <div class="col-12 col-sm-6 col-lg-3">
+            <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-3 card-personal">
+                <img src="tu-foto-samantha.jpg" class="rounded-circle mx-auto d-block mt-3 img-miembro" alt="Samantha Fraile">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Samantha Fraile</h5>
+                    <p class="card-text text-muted small">Estudiante de ingenieria de software apasionada por los animales en busca de su bienestar.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+            <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-3 card-personal">
+                <img src="foto-andres.jpg" class="rounded-circle mx-auto d-block mt-3 img-miembro" alt="Andres Rodriguez">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Andres Rodriguez</h5>
+                    <p class="card-text text-muted small">Estudiante de ingenieria de software enfocado en crear soluciones tecnológicas para el cuidado animal.</p>
+                </div>
+            </div>
+        </div>
+
+    <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card h-100 border border-2 border-secondary border-opacity-25 rounded-4 bg-transparent text-center p-3" style="border-style: dashed !important;">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center">
+                <div class="bg-white rounded-circle shadow-sm mb-3 d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                    <span class="fs-1 text-secondary opacity-50">+</span>
+                </div>
+                <h6 class="text-secondary fw-bold">Próximamente</h6>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card h-100 border border-2 border-secondary border-opacity-25 rounded-4 bg-transparent text-center p-3" style="border-style: dashed !important;">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center">
+                <div class="bg-white rounded-circle shadow-sm mb-3 d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                    <span class="fs-1 text-secondary opacity-50">+</span>
+                </div>
+                <h6 class="text-secondary fw-bold">Próximamente</h6>
+            </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+ <!--Seccion establecida para hablar un poco sobre que es el proyecto y lo que es con informacion breve que permite describirlo, nuevamente se aplican propiedades de bootstrap sobre diseño responsive pero adicionalmente se maneja elementos como la lista que se tomo y se adapto de https://getbootstrap.com/docs/5.0/content/typography/#lists -->
+<section class="container mt-5" id="quienes-somos">
+<div class="row align-items-center">
+    <div class="col-lg-6">
+        <div class="position-relative">
+            <img src="https://images.pexels.com/photos/7516215/pexels-photo-7516215.jpeg" 
+                 class="img-fluid rounded-4 shadow-lg" 
+                 alt="Equipo VitalPet" 
+                 id="img-equipo">
+            <div class="badge-experience bg-primary text-white p-3 rounded-3 position-absolute bottom-0 start-0 m-3 shadow">
+                <span class="h4 fw-bold">queremos iniciar</span> <br> a cuidar tus huellas
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-6 p-lg-5">
+        <h6 class="text-primary mb-2">Nuestra Esencia</h6>
+        <h2 class="fw-bold ">Más que tecnología, somos corazón animal</h2>
+        <p class="text-muted mb-4">
+            En <strong>VitalPet</strong>, nacimos de la necesidad de digitalizar el amor por las mascotas. Somos un equipo de ingenieros y amantes de los animales dedicados a crear soluciones que facilitan la vida de los dueños y mejoran el bienestar de los peludos.
+        </p>
+
+        <ul class="list-unstyled">
+            <li class="mb-3">
+               
+                <div>
+                    <h6 class="fw-bold">Innovación Constante</h6>
+                    <p class="text-muted" id="info-clave">Usamos las últimas herramientas para ayudarte y guiarte en el cuidado de tu mascota.</p>
+                </div>
+            </li>
+            <li class="mb-3">
+                <div>
+                    <h6 class="fw-bold">Compromiso Real</h6>
+                    <p class="text-muted" id="info-clave">Nuestro objetivo es reunir ganancias para ayudar a fundaciones.</p>
+                </div>
+            </li>
+        </ul>
+        
+        <a href="novedades.html" class="btn btn-primary px-4 py-2 mt-3">Ingresa tus datos para recibir novedades</a>
+    </div>
+</div>
+</section>
+ <!--espacio donde se publica informacion de mascotas en proceso de adopcion maneja cambios de color de boton con el css y cssom -->
+ <div class="text-center mb-5 mt-5">
+     <h1 class="display-5 fw-bold" id="Adopta">Panel de adopcion</h1>
+     <p class="text-muted">En este espacio podras ver informacion sobre mascotas en proceso de adopcion</p>
+ </div>
+
+ <div class="row text-center align-items-center g-4">
+     <div class="col-md-4">
+         <div class="card border-0 shadow-sm p-3">
+             <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=300&q=80" 
+                  class="img-fluid rounded-circle border mx-auto" alt="Bichón Maltés"
+                  style="width: 150px; height: 150px; object-fit: cover;">
+             <div class="card-body">
+                 <h5 class="card-title fw-bold">lucho</h5>
+                 <p class="card-text small text-muted">"Porque no son solo mascotas, son parte de tu historia..."</p>
+                 <button class="btn btn-outline-info btn-sm btn-interact">Me interesa</button>
+             </div>
+         </div>
+     </div>
+
+     <div class="col-md-4">
+         <div class="card border-0 shadow-sm p-3">
+             <img src="https://tse3.mm.bing.net/th/id/OIP.8-LW4_it9_xsIjtGTj1knQHaHa?pid=ImgDet&w=474&h=474&rs=1&o=7&rm=3" 
+                  class="img-fluid rounded-circle border mx-auto" alt="Vista Central"
+                  style="width: 150px; height: 150px; object-fit: cover;">
+             <div class="card-body">
+                 <h5 class="card-title fw-bold">paco</h5>
+                 <p class="card-text small text-muted">"Expertos en medicina, especialistas en mimos..."</p>
+                 <button class="btn btn-outline-info btn-sm btn-interact">Me interesa</button>
+             </div>
+         </div>
+     </div>
+
+     <div class="col-md-4">
+         <div class="card border-0 shadow-sm p-3">
+             <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=300&q=80" 
+                  class="img-fluid rounded-circle border mx-auto" alt="Gato Doméstico"
+                  style="width: 150px; height: 150px; object-fit: cover;">
+             <div class="card-body">
+                 <h5 class="card-title fw-bold">lola</h5>
+                 <p class="card-text small text-muted">"Cuidamos su salud, protegemos su alegría..."</p>
+                 <button class="btn btn-outline-info btn-sm btn-interact">Me interesa</button>
+             </div>
+         </div>
+     </div>
+ </div>
+ <!--Si bien esta seccion no esta separada en otra pestaña se definio de esta manera ya que una vez el usuario llena el formulario y "envia" sus datos aplica propiedades del DOM para el cambio de informacion dandole las gracias por llenar el formulario y aplicando varios tipos de formularios de los cuales tambien aplican propiedades de bootstrap-->
+ <section class="mt-5 p-4 bg-light rounded shadow-sm">
+ <h2 class="text-center mb-4">Solicitud de Adopción</h2>
+ <form id="adoption-form" class="row g-3">
+     <div class="col-md-6">
+         <label class="form-label fw-bold">Nombre Completo</label>
+         <input type="text" class="form-control" id="userName" placeholder="Tu nombre" required>
+     </div>
+
+     <div class="col-md-6">
+         <label class="form-label fw-bold">Correo Electrónico</label>
+         <input type="email" class="form-control" id="userEmail" placeholder="correo@ejemplo.com" required>
+     </div>
+
+     <div class="col-md-6">
+         <label class="form-label fw-bold">Teléfono / WhatsApp</label>
+         <input type="tel" class="form-control" id="userPhone" placeholder="Ej: +57 300..." required>
+     </div>
+
+     <div class="col-md-6">
+         <label class="form-label fw-bold">Ciudad y Barrio</label>
+         <input type="text" class="form-control" id="userLocation" placeholder="Bogotá, Chapinero" required>
+     </div>
+
+     <div class="col-md-6">
+         <label class="form-label fw-bold">Tipo de vivienda</label>
+         <select class="form-select" id="homeType" required>
+             <option value="" selected disabled>Selecciona una opción...</option>
+             <option value="apartamento">Apartamento</option>
+             <option value="casa">Casa con patio</option>
+             <option value="finca">Finca / Espacio abierto</option>
+         </select>
+     </div>
+
+     <div class="col-md-6">
+         <label class="form-label fw-bold d-block">¿Has tenido mascotas antes?</label>
+         <div class="form-check form-check-inline mt-2">
+             <input class="form-check-input" type="radio" name="experience" id="expSi" value="si">
+             <label class="form-check-label" for="expSi">Sí</label>
+         </div>
+         <div class="form-check form-check-inline">
+             <input class="form-check-input" type="radio" name="experience" id="expNo" value="no">
+             <label class="form-check-label" for="expNo">No</label>
+         </div>
+     </div>
+
+     <div class="col-12">
+         <label class="form-label fw-bold">¿Cuentanos a quien quieres adoptar y por qué deseas adoptar a este amigo?</label>
+         <textarea class="form-control" id="userMessage" rows="3" placeholder="Cuéntanos un poco sobre el hogar que ofrecerás..."></textarea>
+     </div>
+
+     <div class="col-12 text-center mt-4">
+         <button type="submit" class="btn btn-primary px-5 shadow-sm">Enviar mi solicitud</button>
+     </div>
+ </form>
+
+ <div id="success-msg" class="alert alert-success mt-3 d-none">
+     ¡Gracias! Hemos recibido tus datos, pronto te contactaremos para iniciar el proceso de adopción.
+ </div>
+</section>
+</main>
+<!--Finalmente este espacio va separado como parte del blog de usuarios donde se muestra la gran experiencia de vitalpet u otras experiencias-->
+<div class="container mt-5 " id="Blog">
+<h2 class="mb-4 text-center">Blog de Veterinaria</h2>
+
+<div class="card mb-5 shadow">
+  <div class="card-body">
+    <h4 class="card-title">Cuidado de tu mascota</h4>
+    <p class="card-text">
+      Descubre en este blog sobre los cuidados de tu amigo peludo.
+    </p>
+  </div>
+  
+  <div class="card-footer bg-white">
+    <h6 class="mb-3">Comentarios</h6>
+    
+    <div class="d-flex mb-3">
+      <div class="flex-shrink-0">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMGny6JT1bro_LtIvFbANCb_FVqyr-asmXtQ&s" 
+             class="rounded-circle user-avatar" alt="Laura Martínez">
+      </div>
+      <div class="flex-grow-1 ms-3">
+        <h6 class="mb-0">Laura Martínez</h6>
+        <small class="text-muted">Hace 2 horas</small>
+        <p class="mb-0">Para bañar a tu peludito debes darle algo de comer para que se distraiga con eso.</p>
+      </div>
+    </div>
+
+    <div class="d-flex mb-3">
+      <div class="flex-shrink-0">
+        <img src="https://cdn.pixabay.com/photo/2017/04/30/18/33/kittens-2273598_640.jpg" 
+             class="rounded-circle user-avatar" alt="Julian Sanchez">
+      </div>
+      <div class="flex-grow-1 ms-3">
+        <h6 class="mb-0">Julian Sanchez</h6>
+        <small class="text-muted">Hace 1 día</small>
+        <p class="mb-0">Los gatos son una buena compañía ya que te ayudan a relajarte.</p>
+      </div>
+    </div>
+
+    <form class="mt-3">
+      <div class="mb-2">
+        <input type="text" class="form-control form-control-sm" placeholder="Tu nombre">
+      </div>
+      <div class="mb-2">
+        <textarea class="form-control form-control-sm" rows="2" placeholder="Escribe un comentario"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-sm">Comentar</button>
+    </form>
+  </div>
+</div>
+
+<div class="card mb-5 shadow">
+  <div class="card-body">
+    <h4 class="card-title">Nuevos Comentarios disponibles</h4>
+    <p class="card-text">
+      Hemos agregado nuevos comentarios para tu peludito.
+    </p>
+  </div>
+
+  <div class="card-footer bg-white">
+    <h6 class="mb-3">Comentarios</h6>
+
+    <div class="d-flex mb-3">
+      <div class="flex-shrink-0">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOcR1F0E0jU78VjtEPqM6cdP1aD6LMlF17zA&s" class="rounded-circle user-avatar" alt="Carlos Gómez">
+      </div>
+      <div class="flex-grow-1 ms-3">
+        <h6 class="mb-0">Carlos Gómez</h6>
+        <small class="text-muted">Hace 3 días</small>
+        <p class="mb-0">Ya quiero saber más sobre mi mascota.</p>
+      </div>
+    </div>
+
+    <form class="mt-3">
+      <div class="mb-2">
+        <input type="text" class="form-control form-control-sm" placeholder="Tu nombre">
+      </div>
+      <div class="mb-2">
+        <textarea class="form-control form-control-sm" rows="2" placeholder="Escribe un comentario"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-sm">Comentar</button>
+    </form>
+  </div>
+</div>
+</div>
+
+
+<footer class="text-center py-4 text-muted">
+ <p>&copy; 2026 VitalPet - Tu compañero fiel</p>
+</footer>
+</body>
+</html>
